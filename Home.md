@@ -4,8 +4,8 @@
 **XenoTransfer** is a PocketMine plugin that uses [FormAPI by jojoe77777](https://github.com/jojoe77777/FormAPI) to easily and seamlessly display your servers in a list. The user can click one of the server names and be directly transferred there based on what you setup in the _config.yml_ file.
 ***
 ## XenoTransfer Details
-* **API:** 3.0.0
-* **Version:** 2.1.0
+* **API:** 3.5.1
+* **Version:** 2.7.0
 * **Basic Description:** Lets you transfer between your server network with forms!
 * _Easy to edit config file_
 * _Simple code for editing and debugging_
@@ -14,71 +14,71 @@
 ***
 ## Config File
 ```php
-#Message displayed when the plugin loads (inside quotes)
-Enable_Message: "§aXenoTransfer by §6Xenophilicy §ahas been enabled!"
+# MADE BY:
+#  __    __                                          __        __  __  __                     
+# /  |  /  |                                        /  |      /  |/  |/  |                    
+# $$ |  $$ |  ______   _______    ______    ______  $$ |____  $$/ $$ |$$/   _______  __    __ 
+# $$  \/$$/  /      \ /       \  /      \  /      \ $$      \ /  |$$ |/  | /       |/  |  /  |
+#  $$  $$<  /$$$$$$  |$$$$$$$  |/$$$$$$  |/$$$$$$  |$$$$$$$  |$$ |$$ |$$ |/$$$$$$$/ $$ |  $$ |
+#   $$$$  \ $$    $$ |$$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |$$ |$$ |$$ |      $$ |  $$ |
+#  $$ /$$  |$$$$$$$$/ $$ |  $$ |$$ \__$$ |$$ |__$$ |$$ |  $$ |$$ |$$ |$$ |$$ \_____ $$ \__$$ |
+# $$ |  $$ |$$       |$$ |  $$ |$$    $$/ $$    $$/ $$ |  $$ |$$ |$$ |$$ |$$       |$$    $$ |
+# $$/   $$/  $$$$$$$/ $$/   $$/  $$$$$$/  $$$$$$$/  $$/   $$/ $$/ $$/ $$/  $$$$$$$/  $$$$$$$ |
+#                                         $$ |                                      /  \__$$ |
+#                                         $$ |                                      $$    $$/ 
+#                                         $$/                                        $$$$$$/       
+# EDITED BY:
+#
+#            /$$   /$$                                        
+#           | $$  /$$/                                        
+#   /$$$$$$ | $$ /$$/   /$$$$$$  /$$$$$$$$  /$$$$$$  /$$$$$$$ 
+#  /$$__  $$| $$$$$/   /$$__  $$|____ /$$/ |____  $$| $$__  $$
+# | $$  \ $$| $$  $$  | $$  \ $$   /$$$$/   /$$$$$$$| $$  \ $$
+# | $$  | $$| $$\  $$ | $$  | $$  /$$__/   /$$__  $$| $$  | $$
+# |  $$$$$$/| $$ \  $$|  $$$$$$$ /$$$$$$$$|  $$$$$$$| $$  | $$
+#  \______/ |__/  \__/ \____  $$|________/ \_______/|__/  |__/
+#                           | $$                              
+#                           | $$                              
+#                           |__/  
 
-#Message displayed when the plugin loads (inside quotes)
-Disable_Message: "§cXenoTransfer by §6Xenophilicy §chas been disabled!"
 
-#Choose whether you want to use the compass item in the player's hotbar (TRUE or FALSE)
-Lobby_Server: TRUE
+# Select whether the compass should be enabled
+Compass-Hotbar: true
 
-#You can leave any of these (except the first server) as false to disable them in the form
+# Compass Name → Text that will show on the compass in the player's inventory!
+Compass-Name: "§l§aServer Selector"
 
-#------------------------First Server-------------------------
+# This is the title of the server UI
+UI-Title: "§9Server List"
 
-#Form label goes here
-Server_1_Label: "§6§lLobby Server"
+# This is the message the will show under your title on the server UI
+UI-Message: "§aChoose a server to transfer to!"
 
-#Server IP goes here
-Server_1_IP: "xenoservers.ddns.net"
+# You can set any server (but the first one) to false to disable them inside the UI!
+# You can also use '§' on the labels to colorize your servers inside the UI!
 
-#Server port goes here
-Server_1_Port: "19132"
+Server-1:
+  Label: "§6§lLobby Server" 
+  IP: "xenoservers.ddns.net" 
+  Port: "19132" 
 
-#------------------------Second Server------------------------
+Server-2:
+  Label: "§2§lPrison Server" 
+  IP: "xenoservers.ddns.net"
+  Port: "19133" 
 
-#Form label goes here
-Server_2_Label: "§2§lPrison Server"
+Server-3:
+  Label: "§5§lCreative Server" 
+  IP: "xenoservers.ddns.net"
+  Port: "19134" 
 
-#Server IP goes here
-Server_2_IP: "xenoservers.ddns.net"
+Server-4:
+  Label: "§4§lPvP Server" 
+  IP: "xenoservers.ddns.net"
+  Port: "19135" 
 
-#Server port goes here
-Server_2_Port: "19133"
-
-#-------------------------Third Server-------------------------
-
-#Form label goes here
-Server_3_Label: "§5§lCreative Server"
-
-#Server IP goes here
-Server_3_IP: "xenoservers.ddns.net"
-
-#Server port goes here
-Server_3_Port: "19134"
-
-#-------------------------Fourth Server-------------------------
-
-#Form label goes here
-Server_4_Label: "§4§lPvP Server"
-
-#Server IP goes here
-Server_4_IP: "xenoservers.ddns.net"
-
-#Server port goes here
-Server_4_Port: "19135"
-
-#--------------------------Fifth Server--------------------------
-
-#Form label goes here
-Server_5_Label: false
-
-#Server IP goes here
-Server_5_IP: false
-
-#Server port goes here
-Server_5_Port: false
-
-#-------------------------------------------------------------
+Server-5:
+  Label: false
+  IP: false
+  Port: false
 ```
